@@ -151,7 +151,7 @@ Shifting from prediction to **decision-oriented signals** when predictability is
 Layer 3 shows that even when forecasting power is limited, **risk-aware frameworks**
 can still support informed decision-making.
 
-➡ See `modeling/README.md` for details.
+➡ See `decision_modeling/README.md` for details.
 
 ---
 
